@@ -25,6 +25,8 @@ Expected Work Hours
 **Availability**
 
 
+***
+
 **Anabelle Ndrejaj**
 
 **Monday**: after 5:00PM
@@ -41,6 +43,8 @@ Expected Work Hours
 
 **Sunday**: after 5:00PM
 
+
+***
 
 **Adel Bazzi**
 
@@ -59,6 +63,8 @@ Expected Work Hours
 **Sunday**: free all day
 
 
+***
+
 **Eisha Akbar**
 
 **Monday**: between 2:00PM-10:00PM
@@ -75,6 +81,8 @@ Expected Work Hours
 
 **Sunday**: after 5:00PM
 
+
+***
 
 **Sadia Ahmed**
 
@@ -93,6 +101,8 @@ Expected Work Hours
 **Sunday**: after 7:30PM
 
 
+***
+
 **Sidhant Bhandari**
 
 **Monday**: 2:30PM-3:30PM, 5:30PM-6:45PM, and after 8:30PM
@@ -109,6 +119,8 @@ Expected Work Hours
 
 **Sunday**: all day
 
+
+***
 
 **Ojaswee Panthi**
 
