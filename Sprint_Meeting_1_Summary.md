@@ -1,6 +1,7 @@
 Sprint Meeting 1 Notes and Summary
 
 ***
+**Primary Goal: To get web app started with pages for every feature.**
 
 **Goals and Backlog**
 |   Sprint Goal    |    Backlog      |
