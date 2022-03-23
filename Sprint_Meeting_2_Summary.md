@@ -11,7 +11,6 @@ Sprint Meeting 2 Notes and Summary
 |fix and begin to finalize daily habit tracker| separate javascript from html into different files for debugging, fix errors |
 |fix and begin to finalize daily habit tracker| separate javascript from html into different files for debugging, fix errors |
 |begin to finalize homepage   |add buttons instead of nav bar, make style consistent with other pages|
-
 |fix and begin to finalize calendar| separate javascript from html into different files for debugging, fix errors |
 |fix and begin to finalize daily check in| separate javascript from html into different files for debugging, fix errors |
 |fix and begin to finalize timer| separate javascript from html into different files for debugging, fix errors |
