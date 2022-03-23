@@ -1,0 +1,22 @@
+Sprint Meeting 2 Notes and Summary
+
+***
+**Primary Goal: To improve upon last sprint and make web app more cohesive.**
+
+**Goals and Backlog**
+|   Sprint Goal    |    Backlog      |
+|------------------|-----------------|
+|make style across pages consistent| create css file for style and use the same for all pages |
+|host web app on a server| move current work and files to web server, reconfigure and fix errors |
+|fix and begin to finalize daily habit tracker| separate javascript from html into different files for debugging, fix errors |
+|fix and begin to finalize daily habit tracker| separate javascript from html into different files for debugging, fix errors |
+|begin to finalize homepage   |add buttons instead of nav bar, make style consistent with other pages|
+
+|fix and begin to finalize calendar| separate javascript from html into different files for debugging, fix errors |
+|fix and begin to finalize daily check in| separate javascript from html into different files for debugging, fix errors |
+|fix and begin to finalize timer| separate javascript from html into different files for debugging, fix errors |
+|fix and begin to finalize notes| separate javascript from html into different files for debugging, fix errors |
+|fix and begin to finalize daily quote| separate javascript from html into different files for debugging, fix errors |
+
+
+
