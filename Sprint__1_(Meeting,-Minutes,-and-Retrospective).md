@@ -142,3 +142,6 @@ Expected Work Hours
 ***
 ***
 **Sprint 1 Retrospective**
+What went well: Having frequent team meetings, sharing information and resources through the team chat.
+What can be improved: Starting work earlier in the sprint, being on the same page about goals and timing.
+
