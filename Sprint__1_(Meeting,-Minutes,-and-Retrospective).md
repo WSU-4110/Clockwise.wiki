@@ -145,3 +145,6 @@ Expected Work Hours
 What went well: Having frequent team meetings, sharing information and resources through the team chat.
 What can be improved: Starting work earlier in the sprint, being on the same page about goals and timing.
 
+***
+Scheduled Meetings were held March 4th, March 11th, March 20th, March 21st, March 23rd, April 8th, April 18th, April 20th.
+There were also impromptu meeting held around 5 times, and members frequently called each other for help, and almost all members attend around 80% of the labs, and discussed there as well.
