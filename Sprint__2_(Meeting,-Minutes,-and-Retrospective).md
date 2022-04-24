@@ -22,5 +22,8 @@ Sprint Meeting 2 Notes and Summary
 What went well: All members created working pages, made it to almost every team meeting
 What could be improved: Communicating about what software everyone is using, cohesion in the project as a whole.
 
+***
+Scheduled Meetings were held March 4th, March 11th, March 20th, March 21st, March 23rd, April 8th, April 18th, April 20th.
+There were also impromptu meeting held around 5 times, and members frequently called each other for help, and almost all members attend around 80% of the labs, and discussed there as well.
 
 
