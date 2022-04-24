@@ -8,3 +8,8 @@ Sprint Meeting 3 Notes and Summary
 |------------------|-----------------|
 |have all files on one server| move all files to react.js |
 |have all pages using same languages| use only .js and .css, there is only one .html file in react.js|
+
+***
+**Sprint Retrospective**
+What went well: All members finalized working pages in react.
+What could be improved: The team did not manage to put all the pages together into one application. This is due to not integrating the pages from the beginning, which we should have done in retrospect, but because we were all so new to JS, react.js, etc, we did not know this beforehand.
