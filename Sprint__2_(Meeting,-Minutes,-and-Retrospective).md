@@ -17,5 +17,10 @@ Sprint Meeting 2 Notes and Summary
 |fix and begin to finalize notes| separate javascript from html into different files for debugging, fix errors |
 |fix and begin to finalize daily quote| separate javascript from html into different files for debugging, fix errors |
 
+***
+**Sprint Retrospective**
+What went well: All members created working pages, made it to almost every team meeting
+What could be improved: Communicating about what software everyone is using, cohesion in the project as a whole.
+
 
 
